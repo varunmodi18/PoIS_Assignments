@@ -1,4 +1,4 @@
-# PoIS (Provable and Information-Theoretic Security) Assignments
+# PoIS (Principles of Information Security) Assignments
 
 This repository contains Python implementations for PoIS course assignments focusing on provably secure cryptographic constructions.
 
